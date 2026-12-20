@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录弹窗拦截器</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">×<span class="dot"></span></div>
+    <div class="title-wrap">
+      <div class="title">登录弹窗拦截器</div>
+      <div class="subtitle">自动关闭网页登录对话框</div>
+    </div>
+  </div>
+
+  <div class="card toggle-card">
+    <div class="toggle-info">
+      <div class="toggle-title">自动拦截</div>
+      <div class="toggle-desc">检测到登录弹窗时自动关闭</div>
+    </div>
+    <label class="switch">
+      <input type="checkbox" id="enableToggle" checked>
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-num" id="countNum">0</div>
+      <div class="stat-label">累计关闭</div>
+    </div>
+    <div class="stat-sep"></div>
+    <div class="stat">
+      <div class="stat-num site-num" id="siteRule">—</div>
+      <div class="stat-label">当前站点规则</div>
+    </div>
+  </div>
+
+  <div class="site-info">
+    <span class="site-label">当前域名</span>
+    <span class="site-host" id="hostName">—</span>
+  </div>
+
+  <div class="sites">
+    <div class="sites-title">已内置规则</div>
+    <div class="tags">
+      <span class="tag">知乎</span>
+      <span class="tag">微博</span>
+      <span class="tag">哔哩哔哩</span>
+      <span class="tag">淘宝/天猫</span>
+      <span class="tag">京东</span>
+      <span class="tag">网易</span>
+      <span class="tag">抖音/头条</span>
+      <span class="tag">通用站点</span>
+    </div>
+  </div>
+
+  <div class="footer">关闭的弹窗可在刷新页面后重新出现，属正常现象</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
